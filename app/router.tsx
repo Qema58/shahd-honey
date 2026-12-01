@@ -8,7 +8,8 @@ import {
 } from '@salla.sa/twilight-theme-engine/routes/home';
 import { SliderSkeleton } from '@salla.sa/twilight-components-react';
 import { routeTree } from './routeTree.gen';
-import { GhasaqEditorial } from './components/home/GhasaqEditorial';
+import { ShahdHero } from './components/home/ShahdHero';
+import { ShahdCategories } from './components/home/ShahdCategories';
 import {
   Brands,
   CustomTestimonials,
@@ -43,7 +44,8 @@ registry.register('product:list-page', ProductListPage);
 registry.register('product:list-skeleton', ProductListSkeleton);
 
 registerHomeComponents({
-  'ghasaq-editorial': GhasaqEditorial,
+  'shahd-hero': ShahdHero,
+  'shahd-categories': ShahdCategories,
   ...DefaultHomeComponents,
   brands: Brands,
   'enhanced-slider': EnhancedSlider,
