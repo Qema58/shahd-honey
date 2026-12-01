@@ -1,7 +1,7 @@
 {
-  "name": "ghasaq-fashion",
+  "name": "shahd-honey",
   "version": "1.0.57",
-  "description": "Ghasaq Fashion - Salla React storefront theme (abaya & fashion boutique)",
+  "description": "Shahd Honey - Salla React storefront theme",
   "type": "module",
   "scripts": {
     "dev": "vite dev",
