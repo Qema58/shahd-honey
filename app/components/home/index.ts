@@ -9,4 +9,5 @@ export { PhotosSlider } from './PhotosSlider';
 export { ProductsSlider } from './ProductsSlider';
 export { SliderProductsWithHeader } from './SliderProductsWithHeader';
 export { EnhancedSquareBanners } from './EnhancedSquareBanners';
-export { GhasaqEditorial } from './GhasaqEditorial';
+export { ShahdHero } from './ShahdHero';
+export { ShahdCategories } from './ShahdCategories';
