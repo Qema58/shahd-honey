@@ -1,10 +1,10 @@
 {
     "type": "react",
     "name": {
-        "ar": "غسق للأزياء",
-        "en": "Ghasaq Fashion"
+        "ar": "شهد للعسل",
+        "en": "Shahd Honey"
     },
-    "repository": "https://github.com/Qema58/qema-abaya",
+    "repository": "https://github.com/Qema58/shahd-honey",
     "author_email": "qema5862@gmail.com",
     "features": [
         "mega-menu",
@@ -477,6 +477,125 @@
         }
     ],
     "components": [
+        {
+            "key": "1e33c260-b530-4349-89be-688c202c42cb",
+            "title": {
+                "ar": "هيرو شهد",
+                "en": "Shahd hero"
+            },
+            "path": "home.shahd-hero",
+            "icon": "sicon-layout-02",
+            "fields": [
+                {
+                    "id": "subtitle",
+                    "key": "3444a5ce-4ceb-42be-9751-5e720841a667",
+                    "type": "string",
+                    "format": "text",
+                    "label": "السطر التمهيدي",
+                    "icon": "sicon-format-text-alt",
+                    "required": false,
+                    "value": "من المنحل مباشرة",
+                    "multilanguage": true
+                },
+                {
+                    "id": "title",
+                    "key": "23bd3f81-e680-434e-a1dd-d16e494255d2",
+                    "type": "string",
+                    "format": "text",
+                    "label": "العنوان الرئيسي",
+                    "icon": "sicon-format-text-alt",
+                    "required": false,
+                    "value": "عسل طبيعي من المنحل لبيتك",
+                    "multilanguage": true
+                },
+                {
+                    "id": "description",
+                    "key": "c87ca2ff-0c9a-426c-9297-ad0b1f642bc0",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "الوصف",
+                    "icon": "sicon-format-text-alt",
+                    "required": false,
+                    "value": "سدر وسمر وزهور وأقراص عسل، من خلايانا إلى مائدتك بدون خلط أو إضافات.",
+                    "multilanguage": true
+                },
+                {
+                    "id": "button_text",
+                    "key": "e531dbfb-e61c-4ca5-8979-213e32a52935",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص الزر الأول",
+                    "icon": "sicon-format-text-alt",
+                    "required": false,
+                    "value": "تسوّق العسل",
+                    "multilanguage": true
+                },
+                {
+                    "id": "button_url",
+                    "key": "bae6a90c-ab01-4004-9d52-3c160b3f3020",
+                    "type": "string",
+                    "format": "url",
+                    "label": "رابط الزر الأول",
+                    "icon": "sicon-link",
+                    "required": false,
+                    "value": null
+                },
+                {
+                    "id": "second_button_text",
+                    "key": "46a52245-1e2a-409f-a554-f81959aacdee",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص الزر الثاني",
+                    "icon": "sicon-format-text-alt",
+                    "required": false,
+                    "value": "أنواع العسل",
+                    "multilanguage": true
+                },
+                {
+                    "id": "second_button_url",
+                    "key": "ca9b4e0d-fd30-4469-8be1-4756fa6e665a",
+                    "type": "string",
+                    "format": "url",
+                    "label": "رابط الزر الثاني",
+                    "icon": "sicon-link",
+                    "required": false,
+                    "value": null
+                }
+            ]
+        },
+        {
+            "key": "e287a3e4-c8d6-437c-9f5f-1b06809b2cdd",
+            "title": {
+                "ar": "أنواع العسل",
+                "en": "Honey types"
+            },
+            "path": "home.shahd-categories",
+            "icon": "sicon-layout-02",
+            "fields": [
+                {
+                    "id": "subtitle",
+                    "key": "0d278696-6fe9-4e09-b47d-4360a15ce756",
+                    "type": "string",
+                    "format": "text",
+                    "label": "السطر التمهيدي",
+                    "icon": "sicon-format-text-alt",
+                    "required": false,
+                    "value": "أنواع العسل",
+                    "multilanguage": true
+                },
+                {
+                    "id": "title",
+                    "key": "074d9ce7-073d-41d3-8d2f-4c8cb103e456",
+                    "type": "string",
+                    "format": "text",
+                    "label": "العنوان",
+                    "icon": "sicon-format-text-alt",
+                    "required": false,
+                    "value": "اختر عسلك من المنحل",
+                    "multilanguage": true
+                }
+            ]
+        },
         {
             "key": "186b3f4f-25cf-4d3c-abca-cef7eed6f0ab",
             "title": {
@@ -2281,136 +2400,9 @@
                     "maxLength": 10
                 }
             ]
-        },
-        {
-            "key": "5f65815b-6d4b-4f47-8af2-d6897784f179",
-            "title": {
-                "ar": "بانر تحريري — غسق",
-                "en": "Ghasaq editorial banner"
-            },
-            "path": "home.ghasaq-editorial",
-            "icon": "sicon-layout-02",
-            "fields": [
-                {
-                    "id": "title",
-                    "key": "106e64a2-e01d-4df6-809c-11fcf8086951",
-                    "type": "string",
-                    "format": "text",
-                    "label": "العنوان الرئيسي",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": true,
-                    "required": true,
-                    "value": "أناقة تُروى في تفاصيل العباية"
-                },
-                {
-                    "id": "subtitle",
-                    "key": "2ea88556-a109-4950-bc2c-20e46aa53397",
-                    "type": "string",
-                    "format": "text",
-                    "label": "السطر التمهيدي",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": true,
-                    "required": false,
-                    "value": "تشكيلة الغسق الجديدة"
-                },
-                {
-                    "id": "description",
-                    "key": "95e0b077-6959-4939-b7f1-2c5815548068",
-                    "type": "string",
-                    "format": "textarea",
-                    "label": "الوصف",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": true,
-                    "required": false,
-                    "value": "قصّات مدروسة، أقمشة فاخرة، وتفاصيل تليق بكِ في كل مناسبة. اكتشفي عبايات صُممت لتدوم."
-                },
-                {
-                    "id": "image",
-                    "key": "c69fe1e5-431d-42da-8a45-9687f9bffab7",
-                    "type": "string",
-                    "format": "image",
-                    "label": "الصورة",
-                    "icon": "sicon-image",
-                    "description": "المقاس المناسب 1000×1250 بكسل",
-                    "required": true,
-                    "value": null
-                },
-                {
-                    "id": "image_alt",
-                    "key": "5d5bc46e-2b32-4714-a8c8-a7e06b90ec60",
-                    "type": "string",
-                    "format": "text",
-                    "label": "النص البديل للصورة",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": true,
-                    "required": false,
-                    "value": null
-                },
-                {
-                    "id": "button_text",
-                    "key": "008892d8-d543-4332-8f7e-b32e25dd897f",
-                    "type": "string",
-                    "format": "text",
-                    "label": "نص الزر",
-                    "icon": "sicon-format-text-alt",
-                    "multilanguage": true,
-                    "required": false,
-                    "value": "تسوّقي التشكيلة"
-                },
-                {
-                    "id": "button_url",
-                    "key": "792eae82-5c5b-4899-826e-456d6ee0b9e9",
-                    "type": "string",
-                    "format": "url",
-                    "label": "رابط الزر",
-                    "icon": "sicon-link",
-                    "required": false,
-                    "value": null
-                },
-                {
-                    "id": "reverse",
-                    "key": "148c8f50-a4eb-4614-a99e-84fddfd617c9",
-                    "type": "boolean",
-                    "format": "switch",
-                    "label": "عكس اتجاه الصورة",
-                    "icon": "sicon-swap",
-                    "value": false,
-                    "required": false
-                },
-                {
-                    "id": "bg_color",
-                    "key": "fa075d72-8feb-4d33-8b87-df5d03a50d61",
-                    "type": "string",
-                    "format": "color",
-                    "label": "لون الخلفية",
-                    "icon": "sicon-palette",
-                    "value": "#f8f2e9",
-                    "required": false
-                },
-                {
-                    "id": "text_color",
-                    "key": "eca5cba7-bddc-4ed6-ad4c-b40291adde6f",
-                    "type": "string",
-                    "format": "color",
-                    "label": "لون النص",
-                    "icon": "sicon-palette",
-                    "value": "#241421",
-                    "required": false
-                },
-                {
-                    "id": "show_ornament",
-                    "key": "12cc40f6-a976-445a-bfbc-2d11c4642267",
-                    "type": "boolean",
-                    "format": "switch",
-                    "label": "إظهار الخط الزخرفي",
-                    "icon": "sicon-sparkles",
-                    "value": true,
-                    "required": false
-                }
-            ]
         }
     ],
-    "support_url": "https://github.com/Qema58/qema-abaya",
+    "support_url": "https://github.com/Qema58/shahd-honey",
     "description": {
         "ar": null,
         "en": null
